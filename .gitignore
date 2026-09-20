@@ -9,3 +9,12 @@ build/
 htmlcov/
 .pytest_cache/
 .ruff_cache/
+
+# Build/test artifacts
+report/
+coverage/
+.coverage.*
+.firecrawl/
+*.tsbuildinfo
+.claude/settings.local.json
+.claude/worktrees/
