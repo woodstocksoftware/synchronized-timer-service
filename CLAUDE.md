@@ -1,7 +1,7 @@
 # CLAUDE.md — Synchronized Timer Service
 
 ## What This Is
-Server-authoritative timer microservice for proctored testing. Part of the AdaptiveTest ed-tech suite by Woodstock Software. Public portfolio repo.
+Server-authoritative timer microservice for proctored testing. Part of the AdaptiveTest ed-tech suite by Desert's Edge Solutions LLC. Public portfolio repo.
 
 ## Tech Stack
 - **Language:** Python 3.12
