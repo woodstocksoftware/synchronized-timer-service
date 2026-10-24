@@ -9,6 +9,8 @@ Server-authoritative timer system for proctored testing. All clients receive syn
 ![Coverage](https://img.shields.io/badge/Coverage-96%25-brightgreen)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 
+Part of [AdaptiveTest developer API](https://adaptivetest.io/developers), built by Desert's Edge Solutions.
+
 ## Why This Exists
 
 Timed assessments need tamper-proof timing. Browser-side timers can be paused, manipulated, or desynchronized across students. This service keeps the clock on the server — every connected client sees the same time, updated in real-time via WebSocket.
